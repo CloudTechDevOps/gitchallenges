@@ -1,5 +1,5 @@
 #Nested condition
-marks =70
+marks =90
 lab = 90
 if marks >= 60:
     print ("pass")
